@@ -1,0 +1,22 @@
+[2026-06-30T09:20:11.340Z] Cloning https://github.com/rd0762441-prog/Telegram-Bot.git...
+[2026-06-30T09:20:11.361Z] Cloning into '.'...
+[2026-06-30T09:20:12.257Z] Clone complete.
+[2026-06-30T09:20:12.257Z] Unknown language — attempting to run anyway.
+[2026-06-30T09:20:12.257Z] Starting: node index.js
+[2026-06-30T09:20:12.288Z] node:internal/modules/cjs/loader:1424
+[2026-06-30T09:20:12.288Z]   throw err;
+[2026-06-30T09:20:12.288Z]   ^
+[2026-06-30T09:20:12.288Z] Error: Cannot find module '/home/runner/workspace/artifacts/api-server/bots/2e620a6a-fd7f-4e42-906d-ab1071b3bec3/index.js'
+[2026-06-30T09:20:12.288Z]     at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+[2026-06-30T09:20:12.288Z]     at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+[2026-06-30T09:20:12.288Z]     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+[2026-06-30T09:20:12.288Z]     at Module._load (node:internal/modules/cjs/loader:1227:37)
+[2026-06-30T09:20:12.288Z]     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+[2026-06-30T09:20:12.288Z]     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+[2026-06-30T09:20:12.288Z]     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+[2026-06-30T09:20:12.288Z]     at node:internal/main/run_main_module:33:47 {
+[2026-06-30T09:20:12.288Z]   code: 'MODULE_NOT_FOUND',
+[2026-06-30T09:20:12.288Z]   requireStack: []
+[2026-06-30T09:20:12.288Z] }
+[2026-06-30T09:20:12.288Z] Node.js v24.13.0
+[2026-06-30T09:20:12.291Z] Process exited with code 1
